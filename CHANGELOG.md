@@ -1,3 +1,8 @@
+### 0.1.4
+
+* Remove app from home screen launcher
+* Remove "Gnirehtet" prefix from connection toast messages
+
 ### 0.1.3 (2023-07-14)
 
 * now compatible with Gnirehtet 2.5.1
