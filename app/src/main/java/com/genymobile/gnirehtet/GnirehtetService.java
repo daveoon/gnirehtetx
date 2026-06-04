@@ -255,7 +255,7 @@ public class GnirehtetService extends VpnService {
                     vpnService.notifier.setFailure(false);
 
                     if (!isConnected.getValue() && PreferencesManagerKt.getPreferences().getGnirehtetShowToastOnConnect().getValue()) {
-                        Toast.makeText(vpnService, "Gnirehtet connection established", Toast.LENGTH_SHORT).show();
+                        Toast.makeText(vpnService, "Connection established", Toast.LENGTH_SHORT).show();
                     }
 
                     isConnected.setValue(true);
@@ -272,9 +272,9 @@ public class GnirehtetService extends VpnService {
                         String toastText;
 
                         if (lastConfiguration.stopOnDisconnect()) {
-                            toastText = "Gnirehtet stopped due to no connection";
+                            toastText = "Stopped due to no connection";
                         } else {
-                            toastText = "Gnirehtet connection failed";
+                            toastText = "Connection failed";
                         }
 
                         Toast.makeText(vpnService, toastText, Toast.LENGTH_SHORT).show();
